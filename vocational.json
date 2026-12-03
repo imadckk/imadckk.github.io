@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T01:07:15.871819",
+  "last_updated": "2026-12-03T02:06:45.481069",
   "date_range_checked": {
     "from": "03/12/2026",
     "months_ahead": 1,
@@ -13,7 +13,7 @@
         "class_code": "PSV II",
         "class_name": "e-Hailing I",
         "present_count": "0",
-        "booked_count": "11",
+        "booked_count": "12",
         "out_count": "0",
         "total_students": "50"
       }
