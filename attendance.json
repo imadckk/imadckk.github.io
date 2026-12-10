@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T04:03:49.476205",
+  "last_updated": "2026-12-10T05:04:01.775863",
   "scrape_date_range": {
     "from": "8",
     "to": "30/01/2027",
@@ -542,7 +542,7 @@
       "date": "19/12/2026",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "16",
+      "present_count": "17",
       "total_students": "50"
     },
     {
@@ -570,7 +570,7 @@
       "date": "16/01/2027",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "0",
+      "present_count": "1",
       "total_students": "50"
     },
     {
