@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T02:06:23.398290",
+  "last_updated": "2026-12-10T03:06:02.923674",
   "date_range_checked": {
     "from": "10/12/2026",
     "months_ahead": 1,
@@ -13,7 +13,7 @@
         "class_code": "PSV II",
         "class_name": "e-Hailing I",
         "present_count": "0",
-        "booked_count": "23",
+        "booked_count": "24",
         "out_count": "0",
         "total_students": "50"
       }
@@ -47,7 +47,7 @@
         "class_code": "GDL II",
         "class_name": "GDL - II",
         "present_count": "0",
-        "booked_count": "23",
+        "booked_count": "24",
         "out_count": "0",
         "total_students": "50"
       }
