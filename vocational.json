@@ -1,23 +1,12 @@
 {
-  "last_updated": "2026-12-11T05:06:21.104786",
+  "last_updated": "2026-12-11T06:05:50.345813",
   "date_range_checked": {
     "from": "11/12/2026",
     "months_ahead": 1,
     "weekdays_only": true
   },
   "vocational_summary": {
-    "e-Hailing": [
-      {
-        "date": "17/12/2026",
-        "class_id": "32182",
-        "class_code": "PSV II",
-        "class_name": "e-Hailing I",
-        "present_count": "0",
-        "booked_count": "25",
-        "out_count": "0",
-        "total_students": "50"
-      }
-    ],
+    "e-Hailing": [],
     "Bas Mini": [
       {
         "date": "18/01/2027",
