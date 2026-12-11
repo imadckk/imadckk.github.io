@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T03:06:02.340097",
+  "last_updated": "2026-12-11T04:06:27.614110",
   "date_range_checked": {
     "from": "11/12/2026",
     "months_ahead": 1,
@@ -13,12 +13,23 @@
         "class_code": "PSV II",
         "class_name": "e-Hailing I",
         "present_count": "0",
-        "booked_count": "24",
+        "booked_count": "25",
         "out_count": "0",
         "total_students": "50"
       }
     ],
-    "Bas Mini": [],
+    "Bas Mini": [
+      {
+        "date": "18/01/2027",
+        "class_id": "32548",
+        "class_code": "PSV II",
+        "class_name": "PSV - I",
+        "present_count": "0",
+        "booked_count": "0",
+        "out_count": "0",
+        "total_students": "50"
+      }
+    ],
     "GDL": [
       {
         "date": "16/12/2026",
@@ -36,7 +47,7 @@
         "class_code": "GDL II",
         "class_name": "GDL - II",
         "present_count": "0",
-        "booked_count": "26",
+        "booked_count": "27",
         "out_count": "0",
         "total_students": "50"
       }
