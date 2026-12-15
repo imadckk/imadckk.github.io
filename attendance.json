@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-15T01:07:46.085762",
+  "last_updated": "2026-12-15T06:03:52.224477",
   "scrape_date_range": {
     "from": "8",
-    "to": "10/01/2027",
+    "to": "30/01/2027",
     "weekends_only": true
   },
   "attendance_summary": [
@@ -259,17 +259,227 @@
       "total_students": "50"
     },
     {
+      "date": "5",
+      "class_name": "4",
+      "class_type": "6",
+      "present_count": "7",
+      "total_students": "50"
+    },
+    {
+      "date": "12",
+      "class_name": "11",
+      "class_type": "13",
+      "present_count": "14",
+      "total_students": "50"
+    },
+    {
+      "date": "19",
+      "class_name": "18",
+      "class_type": "20",
+      "present_count": "21",
+      "total_students": "50"
+    },
+    {
+      "date": "26",
+      "class_name": "25",
+      "class_type": "27",
+      "present_count": "28",
+      "total_students": "50"
+    },
+    {
+      "date": "",
+      "class_name": "",
+      "class_type": "",
+      "present_count": "0",
+      "total_students": "50"
+    },
+    {
+      "date": "5",
+      "class_name": "4",
+      "class_type": "6",
+      "present_count": "7",
+      "total_students": "50"
+    },
+    {
+      "date": "12",
+      "class_name": "11",
+      "class_type": "13",
+      "present_count": "14",
+      "total_students": "50"
+    },
+    {
+      "date": "19",
+      "class_name": "18",
+      "class_type": "20",
+      "present_count": "21",
+      "total_students": "50"
+    },
+    {
+      "date": "26",
+      "class_name": "25",
+      "class_type": "27",
+      "present_count": "28",
+      "total_students": "50"
+    },
+    {
+      "date": "",
+      "class_name": "",
+      "class_type": "",
+      "present_count": "0",
+      "total_students": "50"
+    },
+    {
+      "date": "5",
+      "class_name": "4",
+      "class_type": "6",
+      "present_count": "7",
+      "total_students": "50"
+    },
+    {
+      "date": "12",
+      "class_name": "11",
+      "class_type": "13",
+      "present_count": "14",
+      "total_students": "50"
+    },
+    {
+      "date": "19",
+      "class_name": "18",
+      "class_type": "20",
+      "present_count": "21",
+      "total_students": "50"
+    },
+    {
+      "date": "26",
+      "class_name": "25",
+      "class_type": "27",
+      "present_count": "28",
+      "total_students": "50"
+    },
+    {
+      "date": "",
+      "class_name": "",
+      "class_type": "",
+      "present_count": "0",
+      "total_students": "50"
+    },
+    {
+      "date": "5",
+      "class_name": "4",
+      "class_type": "6",
+      "present_count": "7",
+      "total_students": "50"
+    },
+    {
+      "date": "12",
+      "class_name": "11",
+      "class_type": "13",
+      "present_count": "14",
+      "total_students": "50"
+    },
+    {
+      "date": "19",
+      "class_name": "18",
+      "class_type": "20",
+      "present_count": "21",
+      "total_students": "50"
+    },
+    {
+      "date": "26",
+      "class_name": "25",
+      "class_type": "27",
+      "present_count": "28",
+      "total_students": "50"
+    },
+    {
+      "date": "",
+      "class_name": "",
+      "class_type": "",
+      "present_count": "0",
+      "total_students": "50"
+    },
+    {
+      "date": "5",
+      "class_name": "4",
+      "class_type": "6",
+      "present_count": "7",
+      "total_students": "50"
+    },
+    {
+      "date": "12",
+      "class_name": "11",
+      "class_type": "13",
+      "present_count": "14",
+      "total_students": "50"
+    },
+    {
+      "date": "19",
+      "class_name": "18",
+      "class_type": "20",
+      "present_count": "21",
+      "total_students": "50"
+    },
+    {
+      "date": "26",
+      "class_name": "25",
+      "class_type": "27",
+      "present_count": "28",
+      "total_students": "50"
+    },
+    {
+      "date": "",
+      "class_name": "",
+      "class_type": "",
+      "present_count": "0",
+      "total_students": "50"
+    },
+    {
+      "date": "5",
+      "class_name": "4",
+      "class_type": "6",
+      "present_count": "7",
+      "total_students": "50"
+    },
+    {
+      "date": "12",
+      "class_name": "11",
+      "class_type": "13",
+      "present_count": "14",
+      "total_students": "50"
+    },
+    {
+      "date": "19",
+      "class_name": "18",
+      "class_type": "20",
+      "present_count": "21",
+      "total_students": "50"
+    },
+    {
+      "date": "26",
+      "class_name": "25",
+      "class_type": "27",
+      "present_count": "28",
+      "total_students": "50"
+    },
+    {
+      "date": "",
+      "class_name": "",
+      "class_type": "",
+      "present_count": "0",
+      "total_students": "50"
+    },
+    {
       "date": "19/12/2026",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "37",
+      "present_count": "44",
       "total_students": "50"
     },
     {
       "date": "27/12/2026",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "9",
+      "present_count": "10",
       "total_students": "50"
     },
     {
@@ -284,6 +494,27 @@
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
       "present_count": "1",
+      "total_students": "50"
+    },
+    {
+      "date": "16/01/2027",
+      "class_name": "KPP01 GABUNGAN",
+      "class_type": "KPP01 CLASS 1",
+      "present_count": "1",
+      "total_students": "50"
+    },
+    {
+      "date": "24/01/2027",
+      "class_name": "KPP01 GABUNGAN",
+      "class_type": "KPP01 CLASS 1",
+      "present_count": "0",
+      "total_students": "50"
+    },
+    {
+      "date": "30/01/2027",
+      "class_name": "KPP01 GABUNGAN",
+      "class_type": "KPP01 CLASS 1",
+      "present_count": "0",
       "total_students": "50"
     }
   ]
