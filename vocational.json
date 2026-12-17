@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T14:07:39.376967",
+  "last_updated": "2026-12-17T15:07:10.253973",
   "date_range_checked": {
     "from": "17/12/2026",
     "months_ahead": 1,
@@ -54,6 +54,16 @@
       {
         "date": "12/01/2027",
         "class_id": "32622",
+        "class_code": "GDL II",
+        "class_name": "GDL - II",
+        "present_count": "0",
+        "booked_count": "0",
+        "out_count": "0",
+        "total_students": "50"
+      },
+      {
+        "date": "26/01/2027",
+        "class_id": "32623",
         "class_code": "GDL II",
         "class_name": "GDL - II",
         "present_count": "0",
