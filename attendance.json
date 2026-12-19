@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T01:03:47.610640",
+  "last_updated": "2026-12-19T02:03:54.518617",
   "scrape_date_range": {
     "from": "8",
     "to": "30/01/2027",
@@ -472,35 +472,28 @@
       "date": "19/12/2026",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "10",
-      "total_students": "50"
-    },
-    {
-      "date": "19/12/2026",
-      "class_name": "KPP01 GABUNGAN",
-      "class_type": "KPP01 CLASS 2",
-      "present_count": "1",
+      "present_count": "0",
       "total_students": "50"
     },
     {
       "date": "27/12/2026",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "36",
+      "present_count": "38",
       "total_students": "50"
     },
     {
       "date": "03/01/2027",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "3",
+      "present_count": "4",
       "total_students": "50"
     },
     {
       "date": "10/01/2027",
       "class_name": "KPP01 GABUNGAN",
       "class_type": "KPP01 CLASS 1",
-      "present_count": "1",
+      "present_count": "2",
       "total_students": "50"
     },
     {
