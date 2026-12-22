@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T20:06:17.805273",
+  "last_updated": "2026-12-22T01:05:17.143523",
   "date_range_checked": {
-    "from": "21/12/2026",
+    "from": "22/12/2026",
     "months_ahead": 1,
     "weekdays_only": true
   },
@@ -18,7 +18,18 @@
         "total_students": "50"
       }
     ],
-    "Bas Mini": [],
+    "Bas Mini": [
+      {
+        "date": "18/01/2027",
+        "class_id": "32548",
+        "class_code": "PSV II",
+        "class_name": "PSV - I",
+        "present_count": "0",
+        "booked_count": "11",
+        "out_count": "0",
+        "total_students": "50"
+      }
+    ],
     "GDL": [
       {
         "date": "30/12/2026",
