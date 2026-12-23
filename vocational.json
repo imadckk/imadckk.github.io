@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T16:06:07.642333",
+  "last_updated": "2026-12-23T17:05:42.120882",
   "date_range_checked": {
     "from": "23/12/2026",
     "months_ahead": 1,
@@ -18,7 +18,18 @@
         "total_students": "50"
       }
     ],
-    "Bas Mini": [],
+    "Bas Mini": [
+      {
+        "date": "18/01/2027",
+        "class_id": "32548",
+        "class_code": "PSV II",
+        "class_name": "PSV - I",
+        "present_count": "0",
+        "booked_count": "11",
+        "out_count": "0",
+        "total_students": "50"
+      }
+    ],
     "GDL": [
       {
         "date": "30/12/2026",
@@ -37,6 +48,16 @@
         "class_name": "GDL - II",
         "present_count": "0",
         "booked_count": "6",
+        "out_count": "0",
+        "total_students": "50"
+      },
+      {
+        "date": "26/01/2027",
+        "class_id": "32623",
+        "class_code": "GDL II",
+        "class_name": "GDL - II",
+        "present_count": "0",
+        "booked_count": "0",
         "out_count": "0",
         "total_students": "50"
       }
