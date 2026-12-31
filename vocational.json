@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T02:04:50.002071",
+  "last_updated": "2026-12-31T03:04:49.972165",
   "date_range_checked": {
     "from": "31/12/2026",
     "months_ahead": 1,
@@ -25,7 +25,7 @@
         "class_code": "PSV II",
         "class_name": "PSV - I",
         "present_count": "0",
-        "booked_count": "13",
+        "booked_count": "14",
         "out_count": "0",
         "total_students": "50"
       }
